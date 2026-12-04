@@ -6,63 +6,18 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#ffe600">
   <meta name="apple-mobile-web-app-title" content="Mercado Pago">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <link rel="manifest" href="./manifest.webmanifest?v=4">
   <link rel="apple-touch-icon" href="./app-icon-180.png">
   <link rel="icon" href="./app-icon-192.png" type="image/png">
-  <script src="./abertura.js" defer></script>
   <title>Mercado Pago | Demonstração visual</title>
   <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; background: #fff; }
-    [hidden] { display: none !important; }
-    .abertura {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: max(24px, env(safe-area-inset-top)) 22px max(24px, env(safe-area-inset-bottom));
-      background: linear-gradient(165deg, #ffe600 0 38%, #f7f8fc 38%);
-      color: #282834;
-      font: 16px/1.5 system-ui, sans-serif;
-    }
-    .cartao {
-      width: min(100%, 360px);
-      border-radius: 26px;
-      background: #fff;
-      padding: 28px 24px 24px;
-      text-align: center;
-      box-shadow: 0 16px 42px #17193618;
-      animation: aparecer .28s ease-out both;
-    }
-    .marca { display: block; width: 64px; height: 64px; margin: 0 auto 12px; }
-    .rotulo { margin: 0; color: #4949ba; font-weight: 750; font-size: 13px; }
-    h1 { margin: 5px 0 6px; font-size: 25px; line-height: 1.2; }
-    .texto { margin: 0; color: #666679; font-size: 14px; }
-    .pin { display: flex; justify-content: center; gap: 13px; margin: 23px 0; }
-    .pin span { width: 10px; height: 10px; border-radius: 50%; background: #5151d6; }
-    button {
-      width: 100%; min-height: 48px; border: 0; border-radius: 13px;
-      background: #4649d8; color: #fff; font: inherit; font-weight: 700; cursor: pointer;
-    }
-    button:focus-visible { outline: 3px solid #2f348c; outline-offset: 3px; }
-    .painel { display: grid; width: 100%; height: 100vh; height: 100dvh; place-items: center; }
-    .painel img { display: block; width: 100%; height: 100%; object-fit: contain; }
-    @keyframes aparecer { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-    @media (prefers-reduced-motion: reduce) { .cartao { animation: none; } }
+    html, body { margin: 0; width: 100%; height: 100%; background: #fff; }
+    main { display: grid; width: 100%; height: 100vh; height: 100dvh; place-items: center; }
+    img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
   </style>
 </head>
 <body>
-  <div id="abertura" class="abertura" hidden>
-    <section class="cartao" aria-labelledby="titulo">
-      <img class="marca" src="./app-icon-192.png" alt="" width="64" height="64">
-      <p class="rotulo">Modo demonstração</p>
-      <h1 id="titulo">Acesso simulado</h1>
-      <p class="texto">Toque para abrir o painel de demonstração.</p>
-      <div class="pin" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-      <button id="continuar" type="button">Entrar na demonstração</button>
-    </section>
-  </div>
-  <main id="painel" class="painel" tabindex="-1"><img src="./painel-nitido.png" alt="Tela estática do painel de demonstração"></main>
+  <main><img src="./painel-nitido.png" alt="Captura estática da tela de demonstração do Mercado Pago"></main>
 </body>
 </html>
