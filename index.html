@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="apple-mobile-web-app-title" content="Mercado Pago">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" href="./icon-192.png" type="image/png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <title>Mercado Pago | Demonstração</title>
+</head>
+<body>
+  <header class="header">
+    <div class="toolbar">
+      <button class="toolbar-button" type="button" aria-label="Menu" aria-disabled="true">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <span class="demo">Demonstração visual</span>
+      <div class="toolbar-end">
+        <button class="toolbar-button bell" type="button" aria-label="Notificações de exemplo" aria-disabled="true">
+          <img src="./bell.png" alt="" width="24" height="24">
+          <span class="notification" aria-hidden="true">2</span>
+        </button>
+        <button class="toolbar-button profile" type="button" aria-label="Perfil de demonstração" aria-disabled="true">
+          <span class="avatar">DE</span><span class="chevron down" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard" aria-label="Início">
+    <section class="panel balance" aria-label="Saldo de exemplo">
+      <div class="balance-tabs" aria-label="Tipos de saldo">
+        <button type="button" class="tab current" aria-current="true" aria-disabled="true">Saldo</button>
+        <button type="button" class="tab" aria-disabled="true">Cofrinhos</button>
+        <button type="button" class="tab" aria-disabled="true">Investimentos</button>
+        <button type="button" class="tab" aria-disabled="true">Criptomoedas</button>
+      </div>
+      <div class="balance-content">
+        <div class="amount-line">
+          <p class="amount" aria-label="1.248 reais e 37 centavos, valor fictício">R$ 1.248<sup>37</sup></p>
+          <img src="./eye.png" alt="" width="20" height="20">
+        </div>
+        <p class="yield">Rendeu <strong>R$ 5,62</strong></p>
+        <div class="actions">
+          <button type="button" class="action primary" aria-disabled="true">
+            <img src="./pix.png" alt="" width="16" height="16">Fazer Pix
+          </button>
+          <button type="button" class="action" aria-disabled="true">Extrato</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel loan">
+      <h2>Empréstimos</h2>
+      <div class="loan-details">
+        <p>Para comprar parcelado sem cartão, tenha até</p>
+        <strong>R$ 350,00</strong>
+      </div>
+      <button type="button" class="action" aria-disabled="true">Consultar limite</button>
+    </section>
+
+    <section class="panel credit-card">
+      <div class="credit-art" aria-hidden="true"></div>
+      <div class="credit-body">
+        <h2>Cartão de crédito</h2>
+        <p>Sem anuidade. Saiba como pedir seu cartão</p>
+        <button type="button" class="action light" aria-disabled="true">Pedir cartão</button>
+      </div>
+    </section>
+
+    <section class="activities">
+      <h2>Últimas atividades</h2>
+      <button type="button" class="text-action" aria-disabled="true">Conferir todas <span aria-hidden="true">→</span></button>
+      <ul class="activity-list">
+        <li>
+          <span class="activity-icon market" aria-hidden="true">M</span>
+          <div class="activity-details"><strong>Mercado do Bairro</strong><span>Pagamento online</span><small>Visa débito</small></div>
+          <div class="activity-value"><strong>− R$ 25,90</strong><time>09:42</time></div>
+          <span class="chevron" aria-hidden="true"></span>
+        </li>
+        <li>
+          <span class="activity-icon coffee" aria-hidden="true">C</span>
+          <div class="activity-details"><strong>Café da Praça</strong><span class="denied">Recusado</span><small>Visa débito</small></div>
+          <div class="activity-value"><strong class="struck">− R$ 18,00</strong><time>08:30</time></div>
+          <span class="chevron" aria-hidden="true"></span>
+        </li>
+        <li>
+          <span class="activity-icon studio" aria-hidden="true">E</span>
+          <div class="activity-details"><strong>Estúdio Central</strong><span>Pagamento com Pix</span><small>Saldo em conta</small></div>
+          <div class="activity-value"><strong>− R$ 65,00</strong><time>Ontem</time></div>
+          <span class="chevron" aria-hidden="true"></span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="banner" aria-label="Sugestões">
+      <h2>Conecte seus bancos em um só lugar</h2>
+      <button type="button" class="text-action" aria-disabled="true">Conectar banco <span aria-hidden="true">→</span></button>
+    </section>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <footer class="footer">
+      <h2>Seu celular é seu banco digital.</h2>
+      <button type="button" class="action" aria-disabled="true">Baixar o app</button>
+      <ul aria-label="Mais informações">
+        <li>Acessibilidade</li><li>Canal de Libras</li><li>Ouvidoria</li><li>Privacidade</li>
+        <li>Proteção de conta</li><li>Informações adicionais</li><li>Termos e condições</li>
+      </ul>
+      <p>Demonstração visual · Dados fictícios</p>
+    </footer>
+  </main>
+</body>
+</html>
